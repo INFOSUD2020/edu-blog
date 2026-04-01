@@ -1,0 +1,21 @@
+# Laravel & PHP .gitignore
+
+# Laravel
+/vendor/
+/node_modules/
+/public/storage
+/.env
+/.env.backup
+/.env.local
+/.env.prod
+/.env.testing
+
+# PHP
+*.log
+*.phpunit.result.cache
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
